@@ -2,6 +2,8 @@
 #define FREERTOS_CONFIG_H
 
 #include "FreeRTOSConfig_examples_common.h"
+#include "pico/time.h"
+
 #undef configGENERATE_RUN_TIME_STATS
 #define configGENERATE_RUN_TIME_STATS             1
 #undef configUSE_TRACE_FACILITY
